@@ -1,0 +1,6 @@
+adm/lib/provider.local.php
+.rodriguez-contracts/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+tests/output/

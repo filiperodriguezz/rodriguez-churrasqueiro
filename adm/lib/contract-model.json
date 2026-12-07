@@ -1,0 +1,294 @@
+[
+  {
+    "text": "DA IDENTIFICAÇÃO DAS PARTES",
+    "type": "heading"
+  },
+  {
+    "text": "CONTRATADO (Prestador de Serviços)",
+    "type": "subheading"
+  },
+  {
+    "text": "Nome: Rafael Rodriguez",
+    "type": "body"
+  },
+  {
+    "text": "CPF / CNPJ: {{provider_document}}",
+    "type": "body"
+  },
+  {
+    "text": "Telefone / WhatsApp: 11 9 9238-2698",
+    "type": "body"
+  },
+  {
+    "text": "E-mail: rafael@rodriguezchurrasqueiro.com.br",
+    "type": "body"
+  },
+  {
+    "text": "CONTRATANTE (Cliente)",
+    "type": "subheading"
+  },
+  {
+    "text": "Nome/Razão Social: {{name}}",
+    "type": "body"
+  },
+  {
+    "text": "CPF/CNPJ: {{document}}",
+    "type": "body"
+  },
+  {
+    "text": "Telefone / WhatsApp: {{phone}}",
+    "type": "body"
+  },
+  {
+    "text": "E-mail: {{email}}",
+    "type": "body"
+  },
+  {
+    "text": "Endereço: {{address}}",
+    "type": "body"
+  },
+  {
+    "text": "As partes acima identificadas têm, entre si, justo e acertado o presente Contrato de Prestação de Serviços de Churrasqueiro, que se regerá pelas cláusulas e condições seguintes:",
+    "type": "body"
+  },
+  {
+    "text": "DA DATA, HORÁRIO, LOCAL E DURAÇÃO DO EVENTO",
+    "type": "heading"
+  },
+  {
+    "text": "Data do Evento: {{event_date}}",
+    "type": "body"
+  },
+  {
+    "text": "Tempo de Duração do Evento (em horas): {{duration}}",
+    "type": "body"
+  },
+  {
+    "text": "Início do Serviço (Assar): {{start}}",
+    "type": "body"
+  },
+  {
+    "text": "Término do serviço: {{end}}",
+    "type": "body"
+  },
+  {
+    "text": "Chegada Prévia (Preparo/Fogo): {{arrival}}",
+    "type": "body"
+  },
+  {
+    "text": "Endereço e Referência: {{event_address}}",
+    "type": "body"
+  },
+  {
+    "text": "Parágrafo Único: O tempo de chegada antecipada do CONTRATADO (destinado ao acendimento da churrasqueira, preparo de brasas e mise en place) não é descontado do tempo de duração efetiva do evento estipulado acima.",
+    "type": "body"
+  },
+  {
+    "text": "DO OBJETO E ESCOPO DOS SERVIÇOS CONTRATADOS",
+    "type": "heading"
+  },
+  {
+    "text": "O presente contrato tem por objeto a prestação de serviços profissionais de churrasqueiro pelo CONTRATADO para o evento especificado na Cláusula 2ª, contemplando:",
+    "type": "body"
+  },
+  {
+    "text": "Modalidade / Serviços Adicionais Contratados (marcar conforme acordado):",
+    "type": "body"
+  },
+  {
+    "text": "{{standard}} Serviço Padrão de Churrasqueiro (assar, preparar e fatiar na bancada)",
+    "type": "body"
+  },
+  {
+    "text": "{{assistant}} Auxiliar de Churrasco / Apoio de Bancada — Qtd: {{assistant_qty}}",
+    "type": "body"
+  },
+  {
+    "text": "{{waiter}} Serviço de Garçom / Copeira (servir nas mesas) — Qtd: {{waiter_qty}}",
+    "type": "body"
+  },
+  {
+    "text": "Outros serviços adicionais: {{other_services}}",
+    "type": "body"
+  },
+  {
+    "text": "DA QUANTIDADE DE CONVIDADOS E CARDÁPIO",
+    "type": "heading"
+  },
+  {
+    "text": "Número de Convidados (entre adultos e crianças): {{guests}}",
+    "type": "body"
+  },
+  {
+    "text": "Descrição do Cardápio (Cortes de Carnes, Entradas e Acompanhamentos a serem preparados):",
+    "type": "body"
+  },
+  {
+    "text": "Carnes/Cortes: {{meats}}",
+    "type": "body"
+  },
+  {
+    "text": "Entradas/Petiscos: {{starters}}",
+    "type": "body"
+  },
+  {
+    "text": "Acompanhamentos / Guarnições: {{sides}}",
+    "type": "body"
+  },
+  {
+    "text": "Fornecimento dos Insumos: {{supplies}}",
+    "type": "body"
+  },
+  {
+    "text": "IMPORTANTE: O serviço padrão contratado contempla exclusivamente o preparo, o controle de brasa, o assamento e o fatiamento/corte das carnes e itens na bancada da churrasqueira, NÃO INCLUINDO o serviço de garçom ou atendimento para servir os convidados nas mesas, bem como não inclui limpeza geral do salão ou lavagem de louças dos convidados, salvo se houver contratação adicional expressamente descrita abaixo.",
+    "type": "body"
+  },
+  {
+    "text": "Parágrafo Único: Caso o número real de convidados ultrapasse em mais de 10% (dez por cento) a quantidade estipulada nesta cláusula sem aviso prévio de até 48 (quarenta e oito) horas de antecedência, o CONTRATADO reserva-se o direito de cobrar taxa proporcional ao excedente ou adequar o ritmo de produção, não se responsabilizando por eventual insuficiência de insumos fornecidos pelo CONTRATANTE.",
+    "type": "body"
+  },
+  {
+    "text": "DO VALOR, CONDIÇÕES DE PAGAMENTO E HORA ADICIONAL",
+    "type": "heading"
+  },
+  {
+    "text": "Valor Total dos Serviços: {{service_total}}",
+    "type": "body"
+  },
+  {
+    "text": "Valor da Hora Adicional: {{extra_hour}}",
+    "type": "body"
+  },
+  {
+    "text": "Sinal / Reserva de Data ({{deposit_pct}}%): {{deposit}}",
+    "type": "body"
+  },
+  {
+    "text": "Data de Pagamento do Sinal: {{deposit_date}}",
+    "type": "body"
+  },
+  {
+    "text": "Saldo Restante ({{balance_pct}}%): {{balance}}",
+    "type": "body"
+  },
+  {
+    "text": "O pagamento do saldo remanescente deverá ser realizado até a data do evento, antes do início.",
+    "type": "body"
+  },
+  {
+    "text": "Forma de Pagamento Acordada: {{payment}}",
+    "type": "body"
+  },
+  {
+    "text": "Chave PIX / Dados Bancários do CONTRATADO: {{provider_pix}}",
+    "type": "body"
+  },
+  {
+    "text": "Taxa de Deslocamento / Frete: {{travel}}",
+    "type": "body"
+  },
+  {
+    "text": "Parágrafo Primeiro (Da Reserva): A data do evento somente será considerada oficialmente reservada e bloqueada na agenda do CONTRATADO após a compensação do pagamento do sinal estipulado.",
+    "type": "body"
+  },
+  {
+    "text": "Parágrafo Segundo (Da Hora Adicional): Caso o evento ultrapasse o horário de término estipulado na Cláusula 2ª por solicitação ou conveniência do CONTRATANTE, e havendo disponibilidade do CONTRATADO, será cobrado o valor de hora adicional acima definido (tolerância de 15 minutos; após esse prazo, cobra-se a hora integral), a ser quitado ao término do evento.",
+    "type": "body"
+  },
+  {
+    "text": "DAS RESPONSABILIDADES DAS PARTES",
+    "type": "heading"
+  },
+  {
+    "text": "São obrigações do CONTRATADO",
+    "type": "subheading"
+  },
+  {
+    "text": "Comparecer ao local do evento devidamente uniformizado, higienizado e com a antecedência necessária ao preparo da brasa e organização da área de trabalho;",
+    "type": "body"
+  },
+  {
+    "text": "Levar seus próprios utensílios profissionais de corte e manuseio (facas, chaira, pegadores, tábua de corte e avental);",
+    "type": "body"
+  },
+  {
+    "text": "Executar o preparo, tempero, assamento e fatiamento de todas as carnes e itens do cardápio com técnica, higiene e pontualidade;",
+    "type": "body"
+  },
+  {
+    "text": "Manter a área da churrasqueira e a bancada de corte limpas e organizadas durante todo o período de prestação do serviço, recolhendo os resíduos gerados na própria bancada ao final.",
+    "type": "body"
+  },
+  {
+    "text": "São obrigações do CONTRATANTE:",
+    "type": "subheading"
+  },
+  {
+    "text": "Disponibilizar churrasqueira em perfeitas condições de uso, bancada de apoio limpa, ponto de água próximo, iluminação adequada e área coberta/protegida contra chuva para a churrasqueira;",
+    "type": "body"
+  },
+  {
+    "text": "Fornece, em quantidade compatível com o número de convidados (quando não contratado pacote completo), todas as carnes, acompanhamentos, carvão de boa qualidade, acendedor, sal grosso, temperos, travessas/bandejas de serviço e descartáveis;",
+    "type": "body"
+  },
+  {
+    "text": "Garantir a autorização de acesso do CONTRATADO e de seu veículo ao local do evento (condomínios, clubes ou salões), arcando com eventuais taxas do espaço;",
+    "type": "body"
+  },
+  {
+    "text": "Efetuar os pagamentos rigorosamente nas datas e condições pactuadas neste instrumento.",
+    "type": "body"
+  },
+  {
+    "text": "DO CANCELAMENTO, DESISTÊNCIA E REMARCAÇÃO",
+    "type": "heading"
+  },
+  {
+    "text": "Em caso de desistência ou cancelamento por iniciativa do CONTRATANTE:",
+    "type": "body"
+  },
+  {
+    "text": "Com antecedência igual ou superior a 15 (quinze) dias da data do evento: devolução de 50% (cinquenta por cento) do valor pago a título de sinal, retendo-se os outros 50% para cobertura de custos administrativos e bloqueio de agenda;",
+    "type": "body"
+  },
+  {
+    "text": "Com antecedência inferior a 15 (quinze) dias da data do evento: não haverá devolução do valor do sinal pago, a título de multa compensatória pela reserva exclusiva da data e impossibilidade de realocação comercial;",
+    "type": "body"
+  },
+  {
+    "text": "Com antecedência inferior a 48 (quarenta e oito) horas ou não comparecimento (no-show): além da retenção integral do sinal, será devida multa equivalente a 30% (trinta por cento) sobre o saldo restante, acrescida de eventuais custos de insumos já adquiridos pelo CONTRATADO.",
+    "type": "body"
+  },
+  {
+    "text": "Remarcação de Data: O CONTRATANTE poderá solicitar a remarcação do evento uma única vez, sem custo adicional e com aproveitamento integral do sinal já pago, desde que comunique com antecedência mínima de 7 (sete) dias e que a nova data escolhida esteja disponível na agenda do CONTRATADO dentro do prazo máximo de 90 (noventa) dias.",
+    "type": "body"
+  },
+  {
+    "text": "Em caso de cancelamento injustificado por parte do CONTRATADO, este restituirá integralmente (100%) os valores recebidos do CONTRATANTE em até 3 (três) dias úteis, acrescidos de multa de 20% (vinte por cento) sobre o valor do sinal, salvo caso fortuito ou força maior devidamente comprovados (como problemas graves de saúde), hipótese em que se compromete a indicar profissional de igual qualificação técnica ou devolver 100% dos valores pagos sem multa.",
+    "type": "body"
+  },
+  {
+    "text": "DO USO DE IMAGEM E DA PROTEÇÃO DE DADOS",
+    "type": "heading"
+  },
+  {
+    "text": "Ao assinar este contrato, a CONTRATANTE autoriza, gratuitamente, por tempo indeterminado, a divulgação de fotos e vídeos do evento, inclusive daquelas em que apareça, exclusivamente nas redes sociais profissionais do CONTRATADO, para apresentação dos serviços de churrasqueiro. A divulgação deverá preservar o endereço do evento e a identidade de terceiros.",
+    "type": "body"
+  },
+  {
+    "text": "Os dados pessoais fornecidos para a contratação serão tratados pelo CONTRATADO para a execução do serviço e o cumprimento de obrigações legais, com acesso restrito e pelo tempo necessário a essas finalidades, observada a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).",
+    "type": "body"
+  },
+  {
+    "text": "DAS DISPOSIÇÕES GERAIS E DO FORO",
+    "type": "heading"
+  },
+  {
+    "text": "O presente contrato não estabelece qualquer vínculo empregatício, societário ou previdenciário entre o CONTRATANTE e o CONTRATADO (ou sua equipe), tratando-se de prestação de serviços eventuais e autônomos.",
+    "type": "body"
+  },
+  {
+    "text": "Fica eleito o foro da Comarca de São Paulo/SP, para dirimir quaisquer dúvidas ou litígios oriundos deste contrato, renunciando as partes a qualquer outro, por mais privilegiado que seja.",
+    "type": "body"
+  }
+]
