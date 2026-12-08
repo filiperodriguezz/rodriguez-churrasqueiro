@@ -80,7 +80,7 @@ if (sectionLinks.length && sections.length && 'IntersectionObserver' in window) 
   const visibleSections = new Set();
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => entry.isIntersecting ? visibleSections.add(entry.target.id) : visibleSections.delete(entry.target.id));
-    const current = sections.find(section => visibleSections.has(section.id));
+    const current = sections.filter(section => visibleSections.has(section.id)).pop();
     if (!current) return;
     sectionLinks.forEach(link => {
       if (link.hash === `#${current.id}`) link.setAttribute('aria-current','step');
