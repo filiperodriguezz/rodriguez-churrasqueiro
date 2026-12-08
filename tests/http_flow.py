@@ -103,6 +103,25 @@ html,_,_=text(admin,'/adm/')
 html,_,_=text(admin,'/adm/',{'csrf':csrf(html),'action':'login','email':'admin@example.com','password':'Somente-Teste-2026!'})
 check('Cliente Exemplo Ltda.' in html,'Dados permanecem após sair e entrar')
 
+# Exclusão de links fictícios: exige acesso e não pode remover uma ficha já recebida.
+login,_,_=text(stranger,'/adm/')
+text(stranger,'/adm/',{'csrf':csrf(login),'action':'delete_invite','id':revoked['id']})
+check(bool(sql('SELECT * FROM invites WHERE id=?',(revoked['id'],))),'Visitante não pode excluir links')
+html,_,_=text(admin,'/adm/')
+removed,_,_=text(admin,'/adm/',{'csrf':csrf(html),'action':'delete_invite','id':revoked['id']})
+check('Link excluído com sucesso.' in removed and not sql('SELECT * FROM invites WHERE id=?',(revoked['id'],)),'Link revogado excluído e removido da lista')
+try:request(customer,'/adm/formulario.php?t='+revoked['token'])
+except urllib.error.HTTPError as ex:check(ex.code==410,'Link excluído permanece inacessível ao cliente')
+html,_,_=text(admin,'/adm/')
+blocked,_,_=text(admin,'/adm/',{'csrf':csrf(html),'action':'delete_invite','id':ident})
+check('possui dados de um cliente recebidos' in blocked and bool(sql('SELECT * FROM contracts WHERE id=?',(ident,))),'Exclusão não remove ficha recebida nem contrato')
+html,_,_=text(admin,'/adm/')
+text(admin,'/adm/',{'csrf':csrf(html),'action':'create','label':'Convite aberto para excluir','days':'30'})
+opened=sql("SELECT * FROM invites WHERE label='Convite aberto para excluir'")[0]
+html,_,_=text(admin,'/adm/')
+text(admin,'/adm/',{'csrf':csrf(html),'action':'delete_invite','id':opened['id']})
+check(not sql('SELECT * FROM invites WHERE id=?',(opened['id'],)),'Link aberto pode ser excluído sem revogar antes')
+
 summary={'passed':len(checks),'checks':checks,'result':'ok','environment':'PHP local, SQLite temporário, dados fictícios'}
 (out/'http-results.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2))
 print(json.dumps(summary,ensure_ascii=False,indent=2))

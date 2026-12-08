@@ -1,4 +1,7 @@
 'use strict';
+document.querySelectorAll('form[data-confirm]').forEach(form=>form.addEventListener('submit',event=>{
+  if(!window.confirm(form.dataset.confirm)) event.preventDefault();
+}));
 const eventForm = document.querySelector('#event-form');
 const formatMoney = cents => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(cents/100);
 if (eventForm) {
