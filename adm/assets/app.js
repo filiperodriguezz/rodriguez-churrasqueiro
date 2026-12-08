@@ -72,3 +72,20 @@ document.querySelector('#search-events')?.addEventListener('input',e=>{
   document.querySelectorAll('[data-event-row]').forEach(row=>{row.hidden=!row.textContent.toLocaleLowerCase('pt-BR').includes(term);if(!row.hidden)found++;});
   document.querySelector('#search-empty').hidden=found>0||!term;
 });
+
+// A navegação acompanha a leitura sem esconder campos nem interromper o preenchimento.
+const sectionLinks = [...document.querySelectorAll('.form-nav a')];
+const sections = [...document.querySelectorAll('[data-form-section]')];
+if (sectionLinks.length && sections.length && 'IntersectionObserver' in window) {
+  const visibleSections = new Set();
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => entry.isIntersecting ? visibleSections.add(entry.target.id) : visibleSections.delete(entry.target.id));
+    const current = sections.find(section => visibleSections.has(section.id));
+    if (!current) return;
+    sectionLinks.forEach(link => {
+      if (link.hash === `#${current.id}`) link.setAttribute('aria-current','step');
+      else link.removeAttribute('aria-current');
+    });
+  }, {rootMargin:'-80px 0px -45% 0px',threshold:0});
+  sections.forEach(section => observer.observe(section));
+}
